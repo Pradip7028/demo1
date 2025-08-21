@@ -1,0 +1,95 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+	<meta charset="UTF-8">
+	<meta http-equiv="X-UA-Compatible" content="IE=edge">
+	<meta name="viewport" content="width=device-width, initial-scale=1.0">
+	<title>Form</title>
+	<style>
+		div.one{
+			margin: 10px 25%;
+			text-align: center;
+			width:45%;
+		}
+		div.two{
+			margin:40px 0 0 25%;
+			text-align: center;
+			width:50%;		
+		}
+		div.three{
+			width:50%;
+			text-align:center;
+			margin:0 0 0 25%;
+		}		
+		[type="text"]{
+			width:30%;
+		}
+
+		[type="email"]{
+			width:30%;
+		}
+
+		textarea{
+			width:30%;
+		}
+
+		[type="submit"]
+		{
+			width:30%;
+			background-color: blue;
+			color:rgb(184, 183, 183);
+			border-radius: 5px;
+		}
+
+		
+
+	@media screen and (max-width:700px) and (min-width:120px)
+	{
+		
+	}
+	</style>
+</head>
+<body>
+	<div class="one">
+		<h2>Contact Sales</h2>
+	<p>Lorem ipsum dolor sot amet,consettur adipiscing elit.Pellientesque felis ex, lacinia in bibendum vitae, aliquet vel diam. </p>
+</div>
+
+<div class="two">
+
+	<label for="fname">First Name </label>
+    <input type="text" placeholder="Enter First Name">
+	
+
+	<label for="lname">Last Name</label> 
+	<input type="text" placeholder="Enter Last Name">
+	
+</div>
+<div class="three">
+<br><br>
+
+	<label for="company">Company </label>
+		<input type="text" placeholder="Enter Your Company Name">
+	<br>
+
+	<label for="email">Email </label>
+		<input type="email" placeholder="Enter Email Address">
+	<br>
+
+	<label for="phone">Phone number </label>
+		<input type="text" placeholder="Enter Phone number">
+	<br>
+
+	<label for="message">Message </label>
+		<textarea name="message" id="" cols="30" rows="3" placeholder="Enter Message"></textarea>
+	
+
+	<br>
+
+	<label for=""><input type="checkbox">By selecting This you Agree our <a href="#">Terms & Conditions</a></label>
+	<br>
+	<input type="submit" value="Submit">
+
+</div>
+</body>
+</html>
